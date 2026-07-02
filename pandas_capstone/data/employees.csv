@@ -1,0 +1,27 @@
+employee_id,full_name,role,store_id,hire_date,termination_date,annual_salary,salary_currency
+E001,Sarah Kim,Store Manager,S01,2015-03-01,,95000,USD
+E002,James Ortiz,Sales Associate,S01,2019-04-10,,42000,USD
+E003,Maria Chen,Sales Associate,S01,2021-08-15,2024-12-01,40000,USD
+E004,David Brooks,Store Manager,S02,2017-05-20,,88000,USD
+E005,Linda Park,Sales Associate,S02,2020-02-11,,41000,USD
+E006,Tom Alvarez,Sales Associate,S02,2022-07-19,,39000,USD
+E007,Rachel Nguyen,Store Manager,S03,2019-10-30,,79000,USD
+E008,Kevin Smith,Sales Associate,S03,2021-01-05,,38000,USD
+E009,Olivia Turner,Sales Associate,S03,2023-03-14,,37000,USD
+E009,Olivia Turner,Sales Associate,S03,2023-03-14,,37000,USD
+E010,Henry Wallace,Store Manager,S04,2015-12-01,,72000,GBP
+E011,Grace Bennett,Sales Associate,S04,2018-06-23,,32000,GBP
+E012,Charlotte Evans,Store Manager,S05,2018-08-15,,68000,GBP
+E013,Oliver Hughes,Sales Associate,S05,2020-09-09,,30000,GBP
+E014,Amelia Clarke,Sales Associate,S05,2022-11-02,,29500,GBP
+E015,Ravi Kapoor,Store Manager,S06,2014-07-01,,1800000,INR
+E016,Priya Sharma,Sales Associate,S06,2016-03-19,,650000,INR
+E017,Anil Mehta,Sales Associate,S06,2019-05-27,,620000,INR
+E018,Sneha Rao,Store Manager,S07,2020-01-20,,1500000,INR
+E019,Arjun Nair,Sales Associate,S07,2021-06-08,,600000,INR
+E020,Deepak Joshi,Store Manager,S08,2021-05-01,2025-01-15,1400000,INR
+E021,Kiran Desai,Sales Associate,S08,2021-06-15,,580000,INR
+E022,Neha Verma,Regional Ops Analyst,,2019-02-01,,55000,USD
+E023,Chris Yoder,Data Engineer,,2020-08-10,,98000,USD
+E024,Fatima Al-Sayed,Marketing Manager,,2018-04-22,,72000,USD
+E025,Tariq Hassan,Marketing Analyst,,2022-01-17,,54000,USD

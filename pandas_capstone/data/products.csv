@@ -1,0 +1,26 @@
+product_id,product_name,category,base_currency,unit_cost,unit_price,launch_date,discontinued,supplier_id
+P001,Classic Cotton T-Shirt,Apparel,USD,8.50,19.99,2016-01-10,False,SUP-01
+P002,Slim Fit Jeans,Apparel,USD,22.00,49.99,2016-03-01,False,SUP-01
+P003,Running Shoes Pro,Footwear,USD,35.00,89.99,2017-05-15,False,SUP-02
+P004,Leather Wallet,Accessories,USD,12.00,29.99,2018-02-20,False,SUP-03
+P005,Wireless Earbuds X1,Electronics,USD,28.00,79.99,2019-09-01,False,SUP-04
+P006,Bluetooth Speaker Mini,Electronics,USD,18.00,45.99,2019-11-11,1,SUP-04
+P007,Stainless Steel Water Bottle,Home & Kitchen,USD,4.50,14.99,2018-06-06,False,SUP-05
+P008,Non-Stick Frying Pan,home & kitchen,USD,9.00,24.99,2017-08-19,False,SUP-05
+P009,Matte Lipstick Set,Beauty,USD,6.00,18.99,2020-13-05,False,SUP-06
+P010,Hydrating Face Serum,Beauty,USD,10.00,32.99,2020-04-14,False,SUP-06
+P011,Denim Jacket,apparel,GBP,20.00,54.99,2016-09-23,yes,SUP-01
+P012,Wool Scarf,Apparel,GBP,7.00,19.99,2017-12-01,False,SUP-01
+P013,Chelsea Boots,Footwear,GBP,30.00,84.99,2018-10-10,False,SUP-02
+P014,Canvas Tote Bag,Accessories,GBP,5.00,16.99,2019-03-03,False,SUP-03
+P015,Noise Cancelling Headphones,Electronics,GBP,45.00,129.99,2021-02-18,0,SUP-04
+P016,Electric Kettle,Home & Kitchen,GBP,12.00,34.99,2018-01-01,False,SUP-05
+P017,Silk Saree - Banarasi,Apparel,INR,1800.00,4999.00,2015-04-10,False,SUP-07
+P018,Kurta Set - Cotton,Apparel,INR,600.00,1499.00,2016-07-19,False,SUP-07
+P019,Wireless Ear Buds,Electronics,INR,2200.00,6499.00,2020-05-05,False,SUP-04
+P020,Pressure Cooker 5L,Home & Kitchen,INR,900.00,2199.00,2017-02-27,False,SUP-05
+P021,Ayurvedic Face Cream,Beauty,INR,150.00,499.00,2019-08-08,False,SUP-06
+P022,Leather Sandals,Footwear,INR,500.00,1299.00,N/A,False,SUP-02
+P023,Smart Fitness Band,Electronics,USD,25.00,69.99,2022-01-15,False,SUP-04
+P024,Yoga Mat Premium,Home & Kitchen,USD,7.00,29.99,2021-06-01,False,SUP-05
+P025,Discontinued Winter Coat,Apparel,USD,40.00,99.99,2015-11-30,True,SUP-01

@@ -1,0 +1,41 @@
+customer_id,full_name,email,country,city,segment,signup_date,birth_year,marketing_opt_in,status
+CUST-0001,Emily Carter,emily.carter@gmail.com,US,New York,Gold,2021-03-15,1988,Y,active
+CUST-0002,  Michael Chen,michael.chen@yahoo.com,US,Chicago,Silver ,2020-11-02,1990,yes,active
+cust-0003,Sophia Ramirez,sophia.ramirez@hotmail.com,US,Austin,gold,15/01/2022,1979,1,active
+CUST-0004,Daniel Lee,daniel.lee@,US,New York,Bronze,2019-06-30,1995,N,inactive
+CUST-0005,Olivia Wright,olivia.wright@gmail.com,US,Chicago,SILVER,Jan 22 2023,1985,no,active
+CUST-0006,James Patel,james.patel@gmail.com,UK,London,Platinum,2018-02-14,1975,Y,active
+CUST-0007,Amelia Foster,amelia.foster@gmail.com,UK,London,Gold,2022-07-19,1992,yes,active
+CUST-0008,Harry Bell,harry.bell@gmail.com,UK,Manchester,Silver,2020-05-05,1998,0,active
+CUST-0009,Isla Murphy,isla.murphy@gmail.com,UK,Manchester,bronze,2021-09-23,2001,Y,active
+CUST-0010,George Watson,george.watson@gmail.com,UK,London,Gold,,1983,N,inactive
+CUST-0011,Priya Nair,priya.nair@gmail.com,IN,Mumbai,Gold,2019-12-01,1990,Y,active
+CUST-0012,Rohan Iyer,rohan.iyer@gmail.com,IN,Mumbai,Platinum,2017-04-11,1982,yes,active
+CUST-0013,Ananya Rao,ananya.rao@gmail.com,IN,Bangalore,Silver,2021-01-30,1996,Y,active
+CUST-0014,Vikram Singh,vikram.singh@gmail.com,IN,Delhi,Bronze,2022-03-08,2015,N,active
+CUST-0015,Kavya Menon,kavya.menon@gmail.com,IN,Bangalore,gold,2020-08-17,1899,Y,active
+CUST-0016,Ethan Walker,ethan.walker@gmail.com,US,Austin,Silver,2021-05-25,1993,Y,active
+CUST-0017,Ava Robinson,ava.robinson@gmail.com,US,New York,Gold,2016-09-14,1980,yes,churned
+CUST-0018,Noah Hughes,noah.hughes@gmail.com,US,Chicago,Bronze,2023-01-09,2000,N,active
+CUST-0019,Mia Cooper,mia.cooper@gmail.com,US,Austin,Silver,2019-11-11,1991,Y,active
+CUST-0020,Lucas Bailey,lucas.bailey@gmail.com,US,New York,Gold,2018-03-03,1987,Y,active
+CUST-0021,Isabella Ward,isabella.ward@gmail.com,UK,London,Silver,2020-12-19,1994,no,active
+CUST-0022,William Cox,william.cox@gmail.com,UK,Manchester,Gold,2017-08-08,1978,Y,active
+CUST-0023,Chloe Richardson,chloe.richardson@gmail.com,UK,London,Platinum,2015-10-01,1972,Y,active
+CUST-0024,Jacob Reed,jacob.reed@gmail.com,UK,Manchester,bronze,2022-06-27,1999,N,inactive
+CUST-0025,Aditi Kulkarni,aditi.kulkarni@gmail.com,IN,Mumbai,Gold,2019-02-15,1989,Y,active
+CUST-0026,Karan Malhotra,karan.malhotra@gmail.com,IN,Delhi,Silver,2021-07-22,1997,yes,active
+CUST-0027,Sanya Kapoor,sanya.kapoor@gmail.com,IN,Bangalore,Gold,2020-04-09,1985,Y,active
+CUST-0028,Rahul Verma,rahul.verma@gmail.com,IN,Delhi,Bronze,2023-02-14,2002,N,active
+CUST-0029,Meera Pillai,meera.pillai@gmail.com,IN,Mumbai,Silver,2018-11-30,1991,Y,active
+CUST-0030,Emma Phillips,emma.phillips@gmail.com,US,Chicago,Gold,2016-01-20,1984,Y,active
+CUST-0031,Emily Carter,emily.carter88@gmail.com,US,New York,Gold,2023-08-01,1988,Y,active
+CUST-0032,Benjamin Ross,benjamin.ross@gmail.com,US,Austin,Silver,2022-10-10,1993,N,active
+CUST-0033,Charlotte Bailey,charlotte.bailey@gmail.com,UK,London, Gold,2019-05-18,1986,Y,active
+CUST-0034,Freddie Powell,freddie.powell@gmail.com,UK,Manchester,Bronze,2021-03-29,2000,N,active
+CUST-0035,Devika Shah,devika.shah@gmail.com,IN,Bangalore,Platinum,2016-06-06,1976,Y,active
+CUST-0036,Arnav Chopra,arnav.chopra@gmail.com,IN,Delhi,Gold,2020-09-19,1990,Y,active
+CUST-0037,Natalie Cook,natalie.cook@gmail.com,US,New York,Silver,2022-01-01,1995,Y,active
+CUST-0038,Owen Bryant,owen.bryant@gmail.com,US,Chicago,gold,2017-12-05,1981,N,active
+CUST-0039,Lily Foster,lily.foster@gmail.com,UK,London,Silver,2023-04-14,1998,Y,active
+CUST-0040,Tanvi Joshi,tanvi.joshi@gmail.com,IN,Mumbai,Bronze,2021-11-08,2003,N,active

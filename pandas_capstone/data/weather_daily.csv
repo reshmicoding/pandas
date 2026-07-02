@@ -1,0 +1,49 @@
+date,city,avg_temp_c,precipitation_mm,condition
+2025-01-05,New York,-1.2,0.0,Clear
+2025-01-19,New York,2.4,5.2,Snow
+2025-02-02,New York,0.8,,Cloudy
+2025-02-16,New York,3.1,2.0,Clear
+2025-03-02,New York,5.5,10.4,Rain
+2025-03-16,New York,7.2,0.0,Clear
+2025-01-05,Chicago,-6.5,1.0,Snow
+2025-01-19,Chicago,-3.2,0.0,Clear
+2025-02-02,Chicago,-4.1,3.5,Snow
+2025-02-16,Chicago,-1.0,0.0,Clear
+2025-03-02,Chicago,2.3,8.1,Rain
+2025-03-16,Chicago,4.0,0.0,Clear
+2025-01-05,Austin,9.4,0.0,Clear
+2025-01-19,Austin,11.2,4.5,Rain
+2025-02-02,Austin,10.8,0.0,Clear
+2025-02-16,Austin,13.5,0.0,Clear
+2025-03-02,Austin,16.1,12.0,Rain
+2025-03-16,Austin,18.4,0.0,Clear
+2025-01-05,London,4.8,6.2,Rain
+2025-01-19,London,3.5,8.0,Rain
+2025-02-02,London,5.1,0.0,Cloudy
+2025-02-16,London,6.0,4.4,Rain
+2025-03-02,London,8.2,2.1,Cloudy
+2025-03-16,London,9.5,0.0,Clear
+2025-01-05,Manchester,3.9,9.1,Rain
+2025-01-19,Manchester,2.8,10.5,Rain
+2025-02-02,Manchester,4.2,3.0,Cloudy
+2025-02-16,Manchester,5.0,6.6,Rain
+2025-03-02,Manchester,7.1,4.2,Cloudy
+2025-03-16,Manchester,8.3,0.0,Clear
+2025-01-05,Mumbai,26.5,0.0,Clear
+2025-01-19,Mumbai,27.1,0.0,Clear
+2025-02-02,Mumbai,28.0,0.0,Clear
+2025-02-16,Mumbai,29.2,0.0,Clear
+2025-03-02,Mumbai,30.5,0.0,Clear
+2025-03-16,Mumbai,31.8,0.0,Clear
+2025-01-05,Bengaluru,22.4,0.0,Clear
+2025-01-19,Bengaluru,23.1,0.0,Clear
+2025-02-02,Bengaluru,24.0,0.0,Clear
+02/16/2025,Bengaluru,25.2,0.0,Clear
+2025-03-02,Bengaluru,26.8,1.2,Cloudy
+2025-03-16,Bengaluru,28.0,0.0,Clear
+2025-01-05,Delhi,13.2,0.0,Clear
+2025-01-19,Delhi,15.0,0.0,Clear
+2025-02-02,Delhi,17.5,0.0,Clear
+2025-02-16,Delhi,19.8,0.0,Clear
+2025-03-02,Delhi,23.1,0.0,Clear
+2025-03-16,Delhi,26.5,0.0,Clear
